@@ -1,1 +1,82 @@
-{}
+{
+  "ackee": {
+    "id": 172,
+    "url": "https://katalog.nks-hub.cz/en/entries/ackee"
+  },
+  "fathom-analytics": {
+    "id": 173,
+    "url": "https://katalog.nks-hub.cz/en/entries/fathom-analytics"
+  },
+  "goatcounter": {
+    "id": 174,
+    "url": "https://katalog.nks-hub.cz/en/entries/goatcounter"
+  },
+  "matomo": {
+    "id": 176,
+    "url": "https://katalog.nks-hub.cz/en/entries/matomo"
+  },
+  "matomo-mobile": {
+    "id": 175,
+    "url": "https://katalog.nks-hub.cz/en/entries/matomo-mobile"
+  },
+  "next-plausible": {
+    "id": 177,
+    "url": "https://katalog.nks-hub.cz/en/entries/next-plausible"
+  },
+  "openpanel": {
+    "id": 178,
+    "url": "https://katalog.nks-hub.cz/en/entries/openpanel"
+  },
+  "pirsch": {
+    "id": 179,
+    "url": "https://katalog.nks-hub.cz/en/entries/pirsch"
+  },
+  "plausible-analytics": {
+    "id": 180,
+    "url": "https://katalog.nks-hub.cz/en/entries/plausible-analytics"
+  },
+  "plausible-mcp": {
+    "id": 181,
+    "url": "https://katalog.nks-hub.cz/en/entries/plausible-mcp"
+  },
+  "posthog": {
+    "id": 182,
+    "url": "https://katalog.nks-hub.cz/en/entries/posthog"
+  },
+  "rybbit": {
+    "id": 185,
+    "url": "https://katalog.nks-hub.cz/en/entries/rybbit"
+  },
+  "rybbit-flutter-sdk": {
+    "id": 183,
+    "url": "https://katalog.nks-hub.cz/en/entries/rybbit-flutter-sdk"
+  },
+  "rybbit-mcp": {
+    "id": 127,
+    "url": "https://katalog.nks-hub.cz/en/entries/rybbit-mcp"
+  },
+  "rybbit-mobile": {
+    "id": 14,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/rybbit-mobile"
+  },
+  "rybbit-ts": {
+    "id": 184,
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-hub-rybbit-ts"
+  },
+  "simple-analytics": {
+    "id": 186,
+    "url": "https://katalog.nks-hub.cz/en/entries/simple-analytics"
+  },
+  "swetrix": {
+    "id": 187,
+    "url": "https://katalog.nks-hub.cz/en/entries/swetrix"
+  },
+  "umami": {
+    "id": 189,
+    "url": "https://katalog.nks-hub.cz/en/entries/umami"
+  },
+  "umami-mcp-server": {
+    "id": 188,
+    "url": "https://katalog.nks-hub.cz/en/entries/umami-mcp-server"
+  }
+}
