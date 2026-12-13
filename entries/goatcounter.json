@@ -1,0 +1,17 @@
+{
+  "name": "GoatCounter",
+  "url": "https://www.goatcounter.com/",
+  "description": "Web statistics that count visits without cookies or stored personal data, offered as a donation-supported hosted service or a self-hosted app.",
+  "kind": "software",
+  "section": "self-hosted",
+  "tags": [
+    "analytics",
+    "cookieless",
+    "self-hosted",
+    "hosted"
+  ],
+  "platforms": [
+    "web",
+    "self-hosted"
+  ]
+}

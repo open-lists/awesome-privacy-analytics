@@ -1,0 +1,19 @@
+{
+  "name": "Swetrix",
+  "url": "https://swetrix.com/",
+  "repository": "https://github.com/Swetrix/swetrix",
+  "description": "Cookieless web analytics with built-in error tracking and performance monitoring, available as a cloud service or self-hosted.",
+  "kind": "software",
+  "section": "self-hosted",
+  "tags": [
+    "analytics",
+    "cookieless",
+    "self-hosted",
+    "open-source"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "web",
+    "self-hosted"
+  ]
+}

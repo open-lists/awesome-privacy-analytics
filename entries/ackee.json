@@ -1,0 +1,18 @@
+{
+  "name": "Ackee",
+  "url": "https://ackee.electerious.com/",
+  "repository": "https://github.com/electerious/Ackee",
+  "description": "Self-hosted analytics tool built on Node.js that shows anonymized visitor statistics in a minimal dashboard.",
+  "kind": "software",
+  "section": "self-hosted",
+  "tags": [
+    "analytics",
+    "self-hosted",
+    "nodejs",
+    "open-source"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "self-hosted"
+  ]
+}

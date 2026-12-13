@@ -1,0 +1,19 @@
+{
+  "name": "Rybbit Mobile",
+  "url": "https://nks-hub.cz/reference/repo-rybbit-app",
+  "repository": "https://github.com/nks-hub/rybbit-app",
+  "description": "Unofficial Android and iOS client for Rybbit that shows traffic, sessions, events, errors, goals and site performance.",
+  "kind": "software",
+  "section": "mobile-and-desktop-clients",
+  "tags": [
+    "analytics",
+    "mobile",
+    "flutter",
+    "open-source"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "android",
+    "ios"
+  ]
+}

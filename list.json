@@ -1,0 +1,34 @@
+{
+  "title": "Awesome Privacy Analytics",
+  "tagline": "Web and product analytics that work without cookies or run on your own server, with the SDKs and tools around them.",
+  "scope": "Belongs here: web and product analytics tools that work without cookies or can be self-hosted, their SDKs and integrations, mobile and desktop clients, and MCP servers or other AI tools that read their data. Does not belong here: advertising and marketing trackers, tools that require a consent banner in their default setup, archived or abandoned projects, and general business intelligence software.",
+  "requiresOpenSource": false,
+  "catalogCategory": "cat_analytics",
+  "sections": [
+    {
+      "id": "hosted-services",
+      "title": "Hosted Services",
+      "description": "Analytics run by the vendor, with no server of your own to maintain."
+    },
+    {
+      "id": "self-hosted",
+      "title": "Self-Hosted",
+      "description": "Analytics platforms you can install on your own infrastructure."
+    },
+    {
+      "id": "sdks-and-integrations",
+      "title": "SDKs and Integrations",
+      "description": "Libraries that send events to these platforms from apps and frameworks."
+    },
+    {
+      "id": "mobile-and-desktop-clients",
+      "title": "Mobile and Desktop Clients",
+      "description": "Apps for reading your statistics outside the browser."
+    },
+    {
+      "id": "mcp-and-ai-tools",
+      "title": "MCP and AI Tools",
+      "description": "MCP servers that let AI assistants query analytics data."
+    }
+  ]
+}

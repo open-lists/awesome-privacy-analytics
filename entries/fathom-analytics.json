@@ -1,0 +1,15 @@
+{
+  "name": "Fathom Analytics",
+  "url": "https://usefathom.com/",
+  "description": "Hosted website analytics from a Canadian company that works without cookies and needs no consent banner.",
+  "kind": "service",
+  "section": "hosted-services",
+  "tags": [
+    "analytics",
+    "cookieless",
+    "hosted"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

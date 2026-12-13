@@ -1,0 +1,19 @@
+{
+  "name": "Rybbit",
+  "url": "https://rybbit.com/",
+  "repository": "https://github.com/rybbit-io/rybbit",
+  "description": "Cookieless web analytics with session replay, funnels, goals and error tracking, available as an EU-hosted cloud or self-hosted.",
+  "kind": "software",
+  "section": "self-hosted",
+  "tags": [
+    "analytics",
+    "cookieless",
+    "self-hosted",
+    "open-source"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "web",
+    "self-hosted"
+  ]
+}

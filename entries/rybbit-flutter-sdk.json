@@ -1,0 +1,20 @@
+{
+  "name": "Rybbit Flutter SDK",
+  "url": "https://nks-hub.cz/reference/repo-rybbit-flutter-sdk",
+  "repository": "https://github.com/nks-hub/rybbit-flutter-sdk",
+  "description": "Flutter SDK for Rybbit Analytics that tracks screen views, events and errors and keeps a persistent offline queue.",
+  "kind": "software",
+  "section": "sdks-and-integrations",
+  "tags": [
+    "analytics",
+    "sdk",
+    "flutter",
+    "mobile",
+    "open-source"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "android",
+    "ios"
+  ]
+}

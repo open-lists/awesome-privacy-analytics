@@ -1,0 +1,19 @@
+{
+  "name": "Plausible Analytics",
+  "url": "https://plausible.io/",
+  "repository": "https://github.com/plausible/analytics",
+  "description": "Web analytics without cookies that shows all reports on one page, available as a cloud service or a self-hosted Community Edition.",
+  "kind": "software",
+  "section": "self-hosted",
+  "tags": [
+    "analytics",
+    "cookieless",
+    "self-hosted",
+    "open-source"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "web",
+    "self-hosted"
+  ]
+}

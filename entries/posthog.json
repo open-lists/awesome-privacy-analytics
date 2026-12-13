@@ -1,0 +1,19 @@
+{
+  "name": "PostHog",
+  "url": "https://posthog.com/",
+  "repository": "https://github.com/PostHog/posthog",
+  "description": "Product analytics suite with session replay, feature flags and experiments that can be self-hosted.",
+  "kind": "software",
+  "section": "self-hosted",
+  "tags": [
+    "analytics",
+    "product-analytics",
+    "self-hosted",
+    "open-source"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "self-hosted"
+  ]
+}

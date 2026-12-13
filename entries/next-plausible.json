@@ -1,0 +1,15 @@
+{
+  "name": "next-plausible",
+  "url": "https://next-plausible.vercel.app/",
+  "repository": "https://github.com/4lejandrito/next-plausible",
+  "description": "Next.js integration for Plausible Analytics that adds the tracking script, custom events and a proxy for the script.",
+  "kind": "software",
+  "section": "sdks-and-integrations",
+  "tags": [
+    "analytics",
+    "sdk",
+    "nextjs",
+    "open-source"
+  ],
+  "license": "MIT"
+}

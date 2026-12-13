@@ -1,0 +1,19 @@
+{
+  "name": "Matomo",
+  "url": "https://matomo.org/",
+  "repository": "https://github.com/matomo-org/matomo",
+  "description": "PHP analytics platform that keeps all visitor data on your own server and offers a cookieless tracking mode.",
+  "kind": "software",
+  "section": "self-hosted",
+  "tags": [
+    "analytics",
+    "self-hosted",
+    "php",
+    "open-source"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "web",
+    "self-hosted"
+  ]
+}

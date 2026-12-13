@@ -1,0 +1,19 @@
+{
+  "name": "Umami",
+  "url": "https://umami.is/",
+  "repository": "https://github.com/umami-software/umami",
+  "description": "Web analytics platform that tracks page views and custom events without cookies and can run on your own server.",
+  "kind": "software",
+  "section": "self-hosted",
+  "tags": [
+    "analytics",
+    "cookieless",
+    "self-hosted",
+    "open-source"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "self-hosted"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@nks-hub/rybbit-ts",
+  "url": "https://www.npmjs.com/package/@nks-hub/rybbit-ts",
+  "repository": "https://github.com/nks-hub/rybbit-ts",
+  "description": "TypeScript SDK for Rybbit Analytics with typed GA4-compatible events, a Google Tag Manager bridge and an event queue.",
+  "kind": "software",
+  "section": "sdks-and-integrations",
+  "tags": [
+    "analytics",
+    "sdk",
+    "typescript",
+    "open-source"
+  ],
+  "license": "MIT"
+}

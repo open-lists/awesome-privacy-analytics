@@ -1,0 +1,15 @@
+{
+  "name": "Matomo Mobile",
+  "url": "https://matomo.org/mobile/",
+  "description": "Official Matomo app for Android and iOS phones and tablets that shows reports from your Matomo instance.",
+  "kind": "software",
+  "section": "mobile-and-desktop-clients",
+  "tags": [
+    "analytics",
+    "mobile"
+  ],
+  "platforms": [
+    "android",
+    "ios"
+  ]
+}

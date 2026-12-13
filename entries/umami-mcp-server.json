@@ -1,0 +1,14 @@
+{
+  "name": "Umami MCP Server",
+  "url": "https://umami-mcp.macawls.dev/",
+  "repository": "https://github.com/Macawls/umami-mcp-server",
+  "description": "MCP server written in Go that connects Claude Desktop, Cursor and other MCP clients to Umami analytics.",
+  "kind": "mcp_server",
+  "section": "mcp-and-ai-tools",
+  "tags": [
+    "analytics",
+    "mcp",
+    "open-source"
+  ],
+  "license": "MIT"
+}
