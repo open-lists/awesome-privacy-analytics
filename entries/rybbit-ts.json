@@ -12,5 +12,11 @@
     "typescript",
     "czech"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "images": [
+    {
+      "file": "dry-run.webp",
+      "alt": "Terminal with a dry run that logs a page view, events and a user without sending them"
+    }
+  ]
 }
