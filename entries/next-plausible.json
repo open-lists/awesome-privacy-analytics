@@ -5,6 +5,9 @@
   "description": "Next.js integration for Plausible Analytics that adds the tracking script, custom events and a proxy for the script.",
   "kind": "software",
   "section": "sdks-and-integrations",
+  "alsoIn": [
+    "cat_development_frameworks"
+  ],
   "tags": [
     "web-analytics",
     "plausible",
