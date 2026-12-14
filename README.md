@@ -51,7 +51,7 @@ Libraries that send events to these platforms from apps and frameworks.
 Apps for reading your statistics outside the browser.
 
 - [Matomo Mobile](https://katalog.nks-hub.cz/en/entries/matomo-mobile) - Official Matomo app for Android and iOS phones and tablets that shows reports from your Matomo instance. · [web](https://matomo.org/mobile/) · [repo](https://github.com/matomo-org/matomo-mobile-2) ![stars](https://img.shields.io/github/stars/matomo-org/matomo-mobile-2?style=flat)
-- [Rybbit Mobile](https://katalog.nks-hub.cz/cs/polozky/rybbit-mobile) - Unofficial Android and iOS client for Rybbit that shows traffic, sessions, events, errors, goals and site performance. · [web](https://nks-hub.cz/reference/repo-rybbit-app) · [repo](https://github.com/nks-hub/rybbit-app) ![stars](https://img.shields.io/github/stars/nks-hub/rybbit-app?style=flat)
+- [Rybbit Mobile](https://katalog.nks-hub.cz/en/entries/rybbit-mobile) - Unofficial Android and iOS client for Rybbit that shows traffic, sessions, events, errors, goals and site performance. · [web](https://nks-hub.cz/reference/repo-rybbit-app) · [repo](https://github.com/nks-hub/rybbit-app) ![stars](https://img.shields.io/github/stars/nks-hub/rybbit-app?style=flat)
 
 ## MCP and AI Tools
 
