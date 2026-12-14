@@ -16,7 +16,11 @@
   "images": [
     {
       "file": "dry-run.webp",
-      "alt": "Terminal with a dry run that logs a page view, events and a user without sending them"
+      "alt": {
+        "en": "Terminal with a dry run that logs a page view, events and a user without sending them",
+        "cs": "Terminál se zkušebním během, který zobrazení stránky, události a uživatele jen vypíše a nic neodešle",
+        "sk": "Terminál so skúšobným behom, ktorý zobrazenie stránky, udalosti a používateľa len vypíše a nič neodošle"
+      }
     }
   ]
 }
