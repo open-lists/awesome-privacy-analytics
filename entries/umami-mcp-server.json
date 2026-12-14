@@ -5,6 +5,9 @@
   "description": "MCP server written in Go that connects Claude Desktop, Cursor and other MCP clients to Umami analytics.",
   "kind": "mcp_server",
   "section": "mcp-and-ai-tools",
+  "alsoIn": [
+    "cat_analytics"
+  ],
   "tags": [
     "web-analytics",
     "umami"

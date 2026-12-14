@@ -4,6 +4,9 @@
   "description": "Official remote MCP server that lets AI assistants sign in with OAuth and answer questions from your Plausible stats.",
   "kind": "mcp_server",
   "section": "mcp-and-ai-tools",
+  "alsoIn": [
+    "cat_analytics"
+  ],
   "tags": [
     "web-analytics",
     "plausible"
