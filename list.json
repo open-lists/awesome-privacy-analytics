@@ -31,7 +31,7 @@
       "id": "mcp-and-ai-tools",
       "title": "MCP and AI Tools",
       "description": "MCP servers that let AI assistants query analytics data.",
-      "catalogCategory": "cat_ai_mcp_monitoring"
+      "catalogCategory": "cat_development_mcp"
     }
   ]
 }
