@@ -29,7 +29,7 @@ Analytics run by the vendor, with no server of your own to maintain.
 Analytics platforms you can install on your own infrastructure.
 
 - [Ackee](https://katalog.nks-hub.cz/en/entries/ackee) - Self-hosted analytics tool built on Node.js that shows anonymized visitor statistics in a minimal dashboard. · [web](https://ackee.electerious.com/) · [repo](https://github.com/electerious/Ackee) ![stars](https://img.shields.io/github/stars/electerious/Ackee?style=flat)
-- [GoatCounter](https://katalog.nks-hub.cz/en/entries/goatcounter) - Web statistics that count visits without cookies or stored personal data, offered as a donation-supported hosted service or a self-hosted app. · [web](https://www.goatcounter.com/)
+- [GoatCounter](https://katalog.nks-hub.cz/en/entries/goatcounter) - Web statistics that count visits without cookies or stored personal data, offered as a donation-supported hosted service or a self-hosted app. · [web](https://www.goatcounter.com/) · [repo](https://github.com/arp242/goatcounter) ![stars](https://img.shields.io/github/stars/arp242/goatcounter?style=flat)
 - [Matomo](https://katalog.nks-hub.cz/en/entries/matomo) - PHP analytics platform that keeps all visitor data on your own server and offers a cookieless tracking mode. · [web](https://matomo.org/) · [repo](https://github.com/matomo-org/matomo) ![stars](https://img.shields.io/github/stars/matomo-org/matomo?style=flat)
 - [OpenPanel](https://katalog.nks-hub.cz/en/entries/openpanel) - Web and product analytics platform built as an open-source alternative to Mixpanel, with optional self-hosting. · [web](https://openpanel.dev/) · [repo](https://github.com/Openpanel-dev/openpanel) ![stars](https://img.shields.io/github/stars/Openpanel-dev/openpanel?style=flat)
 - [Plausible Analytics](https://katalog.nks-hub.cz/en/entries/plausible-analytics) - Web analytics without cookies that shows all reports on one page, available as a cloud service or a self-hosted Community Edition. · [web](https://plausible.io/) · [repo](https://github.com/plausible/analytics) ![stars](https://img.shields.io/github/stars/plausible/analytics?style=flat)
@@ -50,7 +50,7 @@ Libraries that send events to these platforms from apps and frameworks.
 
 Apps for reading your statistics outside the browser.
 
-- [Matomo Mobile](https://katalog.nks-hub.cz/en/entries/matomo-mobile) - Official Matomo app for Android and iOS phones and tablets that shows reports from your Matomo instance. · [web](https://matomo.org/mobile/)
+- [Matomo Mobile](https://katalog.nks-hub.cz/en/entries/matomo-mobile) - Official Matomo app for Android and iOS phones and tablets that shows reports from your Matomo instance. · [web](https://matomo.org/mobile/) · [repo](https://github.com/matomo-org/matomo-mobile-2) ![stars](https://img.shields.io/github/stars/matomo-org/matomo-mobile-2?style=flat)
 - [Rybbit Mobile](https://katalog.nks-hub.cz/cs/polozky/rybbit-mobile) - Unofficial Android and iOS client for Rybbit that shows traffic, sessions, events, errors, goals and site performance. · [web](https://nks-hub.cz/reference/repo-rybbit-app) · [repo](https://github.com/nks-hub/rybbit-app) ![stars](https://img.shields.io/github/stars/nks-hub/rybbit-app?style=flat)
 
 ## MCP and AI Tools
@@ -70,4 +70,4 @@ Every entry is also published in the [NKS Hub catalog](https://katalog.nks-hub.c
 
 ## License
 
-[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain.
+[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain. The icons in `icons/` belong to their projects; CC0 does not cover them.
