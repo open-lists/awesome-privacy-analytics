@@ -1,0 +1,70 @@
+{
+  "ackee": {
+    "stars": 4735,
+    "archived": false
+  },
+  "goatcounter": {
+    "stars": 6254,
+    "archived": false
+  },
+  "matomo": {
+    "stars": 22098,
+    "archived": false
+  },
+  "matomo-mobile": {
+    "stars": 113,
+    "archived": false
+  },
+  "next-plausible": {
+    "stars": 710,
+    "archived": false
+  },
+  "openpanel": {
+    "stars": 7384,
+    "archived": false
+  },
+  "pirsch": {
+    "stars": 1037,
+    "archived": false
+  },
+  "plausible-analytics": {
+    "stars": 30104,
+    "archived": false
+  },
+  "posthog": {
+    "stars": 41555,
+    "archived": false
+  },
+  "rybbit": {
+    "stars": 13477,
+    "archived": false
+  },
+  "rybbit-flutter-sdk": {
+    "stars": 4,
+    "archived": false
+  },
+  "rybbit-mcp": {
+    "stars": 4,
+    "archived": false
+  },
+  "rybbit-mobile": {
+    "stars": 2,
+    "archived": false
+  },
+  "rybbit-ts": {
+    "stars": 0,
+    "archived": false
+  },
+  "swetrix": {
+    "stars": 1238,
+    "archived": false
+  },
+  "umami": {
+    "stars": 40801,
+    "archived": false
+  },
+  "umami-mcp-server": {
+    "stars": 36,
+    "archived": false
+  }
+}
