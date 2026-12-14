@@ -10,11 +10,13 @@
     "cookieless",
     "session-replay",
     "error-tracking",
-    "rybbit"
+    "rybbit",
+    "mcp"
   ],
   "license": "AGPL-3.0",
   "platforms": [
     "web",
     "self-hosted"
-  ]
+  ],
+  "mcpEndpoint": "https://app.rybbit.io/api/mcp"
 }

@@ -6,10 +6,12 @@
   "section": "hosted-services",
   "tags": [
     "web-analytics",
-    "cookieless"
+    "cookieless",
+    "mcp"
   ],
   "license": "proprietary",
   "platforms": [
     "web"
-  ]
+  ],
+  "mcpEndpoint": "https://mcp.simpleanalytics.com/mcp/v1"
 }

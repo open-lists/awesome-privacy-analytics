@@ -9,11 +9,13 @@
     "web-analytics",
     "product-analytics",
     "cookieless",
-    "umami"
+    "umami",
+    "mcp"
   ],
   "license": "MIT",
   "platforms": [
     "web",
     "self-hosted"
-  ]
+  ],
+  "mcpEndpoint": "https://cloud.umami.is/mcp"
 }

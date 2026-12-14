@@ -9,11 +9,13 @@
     "web-analytics",
     "product-analytics",
     "cookieless",
-    "session-replay"
+    "session-replay",
+    "mcp"
   ],
   "license": "AGPL-3.0",
   "platforms": [
     "web",
     "self-hosted"
-  ]
+  ],
+  "mcpEndpoint": "https://api.openpanel.dev/mcp"
 }

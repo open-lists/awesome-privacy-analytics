@@ -8,11 +8,13 @@
   "tags": [
     "web-analytics",
     "cookieless",
-    "plausible"
+    "plausible",
+    "mcp"
   ],
   "license": "AGPL-3.0",
   "platforms": [
     "web",
     "self-hosted"
-  ]
+  ],
+  "mcpEndpoint": "https://plausible.io/mcp"
 }

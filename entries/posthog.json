@@ -9,11 +9,13 @@
     "product-analytics",
     "web-analytics",
     "session-replay",
-    "error-tracking"
+    "error-tracking",
+    "mcp"
   ],
   "license": "MIT",
   "platforms": [
     "web",
     "self-hosted"
-  ]
+  ],
+  "mcpEndpoint": "https://mcp.posthog.com/mcp"
 }
