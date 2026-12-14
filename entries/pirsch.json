@@ -6,10 +6,9 @@
   "kind": "service",
   "section": "hosted-services",
   "tags": [
-    "analytics",
+    "web-analytics",
     "cookieless",
-    "hosted",
-    "open-source"
+    "go"
   ],
   "license": "AGPL-3.0",
   "platforms": [

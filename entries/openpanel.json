@@ -6,10 +6,10 @@
   "kind": "software",
   "section": "self-hosted",
   "tags": [
-    "analytics",
+    "web-analytics",
     "product-analytics",
-    "self-hosted",
-    "open-source"
+    "cookieless",
+    "session-replay"
   ],
   "license": "AGPL-3.0",
   "platforms": [

@@ -18,17 +18,20 @@
     {
       "id": "sdks-and-integrations",
       "title": "SDKs and Integrations",
-      "description": "Libraries that send events to these platforms from apps and frameworks."
+      "description": "Libraries that send events to these platforms from apps and frameworks.",
+      "catalogCategory": "cat_analytics_clients"
     },
     {
       "id": "mobile-and-desktop-clients",
       "title": "Mobile and Desktop Clients",
-      "description": "Apps for reading your statistics outside the browser."
+      "description": "Apps for reading your statistics outside the browser.",
+      "catalogCategory": "cat_analytics_clients"
     },
     {
       "id": "mcp-and-ai-tools",
       "title": "MCP and AI Tools",
-      "description": "MCP servers that let AI assistants query analytics data."
+      "description": "MCP servers that let AI assistants query analytics data.",
+      "catalogCategory": "cat_ai_mcp_monitoring"
     }
   ]
 }

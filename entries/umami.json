@@ -6,10 +6,10 @@
   "kind": "software",
   "section": "self-hosted",
   "tags": [
-    "analytics",
+    "web-analytics",
+    "product-analytics",
     "cookieless",
-    "self-hosted",
-    "open-source"
+    "umami"
   ],
   "license": "MIT",
   "platforms": [

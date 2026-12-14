@@ -5,9 +5,9 @@
   "kind": "mcp_server",
   "section": "mcp-and-ai-tools",
   "tags": [
-    "analytics",
     "mcp",
-    "hosted"
+    "web-analytics",
+    "plausible"
   ],
   "mcpEndpoint": "https://plausible.io/mcp"
 }

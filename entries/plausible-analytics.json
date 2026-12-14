@@ -6,10 +6,9 @@
   "kind": "software",
   "section": "self-hosted",
   "tags": [
-    "analytics",
+    "web-analytics",
     "cookieless",
-    "self-hosted",
-    "open-source"
+    "plausible"
   ],
   "license": "AGPL-3.0",
   "platforms": [

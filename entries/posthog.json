@@ -6,10 +6,10 @@
   "kind": "software",
   "section": "self-hosted",
   "tags": [
-    "analytics",
     "product-analytics",
-    "self-hosted",
-    "open-source"
+    "web-analytics",
+    "session-replay",
+    "error-tracking"
   ],
   "license": "MIT",
   "platforms": [

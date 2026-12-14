@@ -6,10 +6,9 @@
   "kind": "software",
   "section": "mobile-and-desktop-clients",
   "tags": [
-    "analytics",
-    "mobile",
-    "flutter",
-    "open-source"
+    "rybbit",
+    "web-analytics",
+    "czech"
   ],
   "license": "GPL-3.0",
   "platforms": [

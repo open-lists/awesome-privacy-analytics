@@ -5,10 +5,10 @@
   "kind": "service",
   "section": "hosted-services",
   "tags": [
-    "analytics",
-    "cookieless",
-    "hosted"
+    "web-analytics",
+    "cookieless"
   ],
+  "license": "proprietary",
   "platforms": [
     "web"
   ]

@@ -6,9 +6,9 @@
   "kind": "mcp_server",
   "section": "mcp-and-ai-tools",
   "tags": [
-    "analytics",
     "mcp",
-    "open-source"
+    "web-analytics",
+    "umami"
   ],
   "license": "MIT"
 }

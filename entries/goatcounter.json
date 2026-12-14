@@ -1,15 +1,15 @@
 {
   "name": "GoatCounter",
   "url": "https://www.goatcounter.com/",
+  "repository": "https://github.com/arp242/goatcounter",
   "description": "Web statistics that count visits without cookies or stored personal data, offered as a donation-supported hosted service or a self-hosted app.",
   "kind": "software",
   "section": "self-hosted",
   "tags": [
-    "analytics",
-    "cookieless",
-    "self-hosted",
-    "hosted"
+    "web-analytics",
+    "cookieless"
   ],
+  "license": "LicenseRef-EUPL-1.2-modified",
   "platforms": [
     "web",
     "self-hosted"

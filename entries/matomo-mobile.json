@@ -1,13 +1,15 @@
 {
   "name": "Matomo Mobile",
   "url": "https://matomo.org/mobile/",
+  "repository": "https://github.com/matomo-org/matomo-mobile-2",
   "description": "Official Matomo app for Android and iOS phones and tablets that shows reports from your Matomo instance.",
   "kind": "software",
   "section": "mobile-and-desktop-clients",
   "tags": [
-    "analytics",
-    "mobile"
+    "web-analytics",
+    "matomo"
   ],
+  "license": "GPL-3.0-or-later",
   "platforms": [
     "android",
     "ios"

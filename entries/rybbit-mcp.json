@@ -6,10 +6,10 @@
   "kind": "mcp_server",
   "section": "mcp-and-ai-tools",
   "tags": [
-    "analytics",
     "mcp",
-    "typescript",
-    "open-source"
+    "web-analytics",
+    "rybbit",
+    "czech"
   ],
   "license": "MIT"
 }

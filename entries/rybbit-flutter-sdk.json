@@ -6,11 +6,12 @@
   "kind": "software",
   "section": "sdks-and-integrations",
   "tags": [
-    "analytics",
+    "rybbit",
+    "web-analytics",
     "sdk",
     "flutter",
     "mobile",
-    "open-source"
+    "czech"
   ],
   "license": "GPL-3.0",
   "platforms": [

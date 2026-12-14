@@ -6,10 +6,11 @@
   "kind": "software",
   "section": "sdks-and-integrations",
   "tags": [
-    "analytics",
-    "sdk",
+    "web-analytics",
+    "plausible",
     "nextjs",
-    "open-source"
+    "sdk",
+    "typescript"
   ],
   "license": "MIT"
 }

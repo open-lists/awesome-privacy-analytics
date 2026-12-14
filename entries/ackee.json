@@ -6,10 +6,10 @@
   "kind": "software",
   "section": "self-hosted",
   "tags": [
-    "analytics",
-    "self-hosted",
+    "web-analytics",
+    "cookieless",
     "nodejs",
-    "open-source"
+    "graphql"
   ],
   "license": "MIT",
   "platforms": [
