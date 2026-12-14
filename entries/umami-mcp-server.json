@@ -6,9 +6,10 @@
   "kind": "mcp_server",
   "section": "mcp-and-ai-tools",
   "tags": [
-    "mcp",
     "web-analytics",
     "umami"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "mcpPackage": "docker run -i --rm ghcr.io/macawls/umami-mcp-server",
+  "mcpRelation": "community"
 }

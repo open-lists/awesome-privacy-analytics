@@ -6,10 +6,11 @@
   "kind": "mcp_server",
   "section": "mcp-and-ai-tools",
   "tags": [
-    "mcp",
     "web-analytics",
     "rybbit",
     "czech"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "mcpPackage": "npx @nks-hub/rybbit-mcp",
+  "mcpRelation": "community"
 }
