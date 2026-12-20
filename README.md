@@ -2,7 +2,7 @@
 
 > Web and product analytics that work without cookies or run on your own server, with the SDKs and tools around them.
 
-![Entries](https://img.shields.io/badge/entries-20-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-21-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Belongs here: web and product analytics tools that work without cookies or can be self-hosted, their SDKs and integrations, mobile and desktop clients, and MCP servers or other AI tools that read their data. Does not belong here: advertising and marketing trackers, tools that require a consent banner in their default setup, archived or abandoned projects, and general business intelligence software.
 
@@ -18,6 +18,7 @@ Belongs here: web and product analytics tools that work without cookies or can b
 
 Analytics run by the vendor, with no server of your own to maintain.
 
+- [DotRelay](https://katalog.nks-hub.cz/en/entries/dotrelay) - Cookie-less web analytics with a server-side Meta and TikTok conversion relay and an MCP server for querying traffic. · [web](https://dotrelay.app/)
 - [Fathom Analytics](https://katalog.nks-hub.cz/en/entries/fathom-analytics) - Hosted website analytics from a Canadian company that works without cookies and needs no consent banner. · [web](https://usefathom.com/)
 - [Pirsch](https://katalog.nks-hub.cz/en/entries/pirsch) - Cookie-free web analytics made and hosted in Germany, built on an open-source Go library for server-side tracking. · [web](https://pirsch.io/) · [repo](https://github.com/pirsch-analytics/pirsch) ![stars](https://img.shields.io/github/stars/pirsch-analytics/pirsch?style=flat)
 - [Simple Analytics](https://katalog.nks-hub.cz/en/entries/simple-analytics) - EU-hosted website analytics that sets no cookies and stores no personal data or visitor identifiers. · [web](https://www.simpleanalytics.com/)
