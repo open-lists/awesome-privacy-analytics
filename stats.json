@@ -1,14 +1,14 @@
 {
   "ackee": {
-    "stars": 4735,
+    "stars": 4736,
     "archived": false
   },
   "goatcounter": {
-    "stars": 6254,
+    "stars": 6273,
     "archived": false
   },
   "matomo": {
-    "stars": 22098,
+    "stars": 22106,
     "archived": false
   },
   "matomo-mobile": {
@@ -20,23 +20,23 @@
     "archived": false
   },
   "openpanel": {
-    "stars": 7384,
+    "stars": 7406,
     "archived": false
   },
   "pirsch": {
-    "stars": 1037,
+    "stars": 1038,
     "archived": false
   },
   "plausible-analytics": {
-    "stars": 30104,
+    "stars": 30188,
     "archived": false
   },
   "posthog": {
-    "stars": 41555,
+    "stars": 41686,
     "archived": false
   },
   "rybbit": {
-    "stars": 13477,
+    "stars": 13513,
     "archived": false
   },
   "rybbit-flutter-sdk": {
@@ -56,11 +56,11 @@
     "archived": false
   },
   "swetrix": {
-    "stars": 1238,
+    "stars": 1241,
     "archived": false
   },
   "umami": {
-    "stars": 40801,
+    "stars": 40922,
     "archived": false
   },
   "umami-mcp-server": {
